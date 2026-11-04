@@ -117,11 +117,11 @@ def end_game():
     dt = t - t0
     canvas.create_text(
         WIDTH // 2, HEIGHT // 2,
-        text=f"Игра окончена! Счёт: {score} Game time:{dt//60} minutes, {round(dt%60, 4)} seconds",
+        text=f"Game over! Scores: {score} Game time: {dt//60} minutes, {round(dt%60, 4)} seconds",
         fill="white",
         font=("Times New Roman", 10)
     )
-    f.write(time.ctime(t) + f" Points:{score} Game time:{dt//60} minutes, {round(dt%60, 4)} seconds" + '\n')
+    f.write(time.ctime(t) + f" Scores: {score} Game time: {dt//60} minutes, {round(dt%60, 4)} seconds" + '\n')
     f.close()
 # Обновление заголовка окна
 def update_title():
