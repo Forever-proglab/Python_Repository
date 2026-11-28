@@ -7,7 +7,7 @@ HEIGHT = 400        # Высота окна
 DIRECTIONS = ["Up", "Down", "Left", "Right"]  # Допустимые направления
 CELL_SIZE = 10      # Размер одной клетки (и еды, и сегмента змейки)
 DELAY = 100    # Задержка между кадрами (мс)
-f = open("data.txt", "a")
+f = open("/home/ildarabs/Documents/GitHub/Python_Repository/snake/data.txt", "a")
 # Окно игры
 root = tk.Tk()
 t0 = time.time()
